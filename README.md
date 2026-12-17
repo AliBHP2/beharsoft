@@ -18,6 +18,7 @@ assets/css/theme.css    The shared theme (colours, fonts, every component)
 assets/js/site.js       Header, footer, project list, language switch, lightbox
 assets/img/<project>/   Web-ready images (WebP, resized) — generated from images/
 assets/img/og/          Social-share preview images (1200×630)
+assets/video/<project>/ Trailers (web-encoded H.264 MP4, each kept well under GitHub's 100 MB file limit) + poster frames
 images/                 Original full-size artwork, one folder per project (not loaded by the pages)
 tools/build_images.py   Turns images/ originals into the web images in assets/img/
 ```

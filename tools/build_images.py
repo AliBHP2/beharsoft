@@ -85,10 +85,46 @@ IMAGES = {
     'my-lost-parts/help.webp':         ('my Lost Parts/Help Screen.png',                         1400, 800),
 
     # ---- Nawyah (tank, tile and concept art comes from the Nawyah repo; these are from images/Nowiah) ----
-    'nawyah/play-1.webp':              ('Nowiah/In game Screen OLD(A)_01.png',                   1400, 800, {'quality': 72}),
-    'nawyah/play-2.webp':              ('Nowiah/In game Screen OLD(A)_02.png',                   1400, 1000, {'quality': 72}),
-    'nawyah/play-3.webp':              ('Nowiah/In game Screen OLD(A)_03.png',                   1400, 900, {'quality': 72}),
-    'nawyah/select-players.webp':      ('Nowiah/Select players OLD(A)_04.png',                   1400, 900),
+    'nawyah/play-1.webp':              ('Nowiah/History/In game Screen OLD(A)_01.png',                   1400, 800, {'quality': 72}),
+    'nawyah/play-2.webp':              ('Nowiah/History/In game Screen OLD(A)_02.png',                   1400, 1000, {'quality': 72}),
+    'nawyah/play-3.webp':              ('Nowiah/History/In game Screen OLD(A)_03.png',                   1400, 900, {'quality': 72}),
+    'nawyah/select-players.webp':      ('Nowiah/History/Select players OLD(A)_04.png',                   1400, 900),
+    # Nowiah story update (Dec 2026): logo, key art, tanks, cast, story art, new screenshots
+    'nawyah/poster.webp':              ('Nowiah/Poster.png',                                     1600, 800, {'quality': 80}),
+    'nawyah/victory.webp':             ('Nowiah/Story/Winning.png',                              1600, 800, {'quality': 80}),
+    'nawyah/game-over.webp':           ('Nowiah/Story/GameOver Nowiah.png',                      1024, 512),
+    'nawyah/game-over-player.webp':    ('Nowiah/Story/GameOver Player.png',                      1024, 512),
+    'nawyah/barq.webp':                ('Nowiah/Tanks/Barq.png',                                 600, 600),
+    'nawyah/qaher.webp':               ('Nowiah/Tanks/Qaher.png',                                600, 600),
+    'nawyah/jabar.webp':               ('Nowiah/Tanks/Jabar.png',                                700, 700),
+    'nawyah/sewar.webp':               ('Nowiah/Sewar.png',                                      420, 1100),
+    'nawyah/huda.webp':                ('Nowiah/Hudda.png',                                      420, 1100),
+    'nawyah/fars.webp':                ('Nowiah/Fares.png',                                      420, 1100),
+    'nawyah/feda.webp':                ('Nowiah/Feda.png',                                       420, 1100),
+    'nawyah/juhina.webp':              ('Nowiah/Juhinah.png',                                    420, 1100),
+    'nawyah/jumana.webp':              ('Nowiah/Jumana.png',                                     420, 1100),
+    'nawyah/rami.webp':                ('Nowiah/Slman.png',                                      600, 1000),
+    'nawyah/sarmad.webp':              ('Nowiah/Sarmad.png',                                     570, 776),
+    'nawyah/sarmad-back.webp':         ('Nowiah/Saramad Back.png',                               800, 800),
+    'nawyah/cast-sheet.webp':          ('Nowiah/Sewar Full_1K.png',                              2000, 800),
+    'nawyah/sewar-win.webp':           ('Nowiah/Story/Sewar Winning.png',                        500, 1400),
+    'nawyah/fars-win.webp':            ('Nowiah/Story/Fars Winning.png',                         600, 1100),
+    'nawyah/tank-colours.webp':        ('Nowiah/Barq and qaher Coloring suggestion.png',         1000, 920),
+    'nawyah/powerups.webp':            ('Nowiah/Powerups.png',                                   1400, 800),
+    'nawyah/story-lab.webp':           ('Nowiah/Story/lab-heroes.jpg',                           1400, 800, {'quality': 78}),
+    'nawyah/story-core.webp':          ('Nowiah/Story/nowiah-core.jpg',                          1400, 800, {'quality': 78}),
+    'nawyah/story-army.webp':          ('Nowiah/Story/enemy-army.jpg',                           1400, 800, {'quality': 78}),
+    'nawyah/story-sarmad.webp':        ('Nowiah/Story/sarmad-lair.jpg',                          1400, 800, {'quality': 78}),
+    'nawyah/screen-forest-base.webp':  ('Nowiah/Screens/forest-base.jpg',                        1600, 900, {'quality': 78}),
+    'nawyah/screen-coop.webp':         ('Nowiah/Screens/training-coop.jpg',                      1600, 900, {'quality': 78}),
+    'nawyah/screen-qaher.webp':        ('Nowiah/Screens/qaher-missiles.jpg',                     1600, 900, {'quality': 78}),
+    'nawyah/screen-jabar.webp':        ('Nowiah/Screens/jabar-attack.jpg',                       1600, 900, {'quality': 78}),
+    'nawyah/screen-reward.webp':       ('Nowiah/Screens/reward.jpg',                             1600, 900, {'quality': 78}),
+    'nawyah/screen-select.webp':       ('Nowiah/Screens/select.jpg',                             1600, 900, {'quality': 78}),
+    'nawyah/screen-story.webp':        ('Nowiah/Screens/story-alarm.jpg',                        1600, 900, {'quality': 78}),
+    'nawyah/screen-forest-battle.webp':('Nowiah/Screens/forest-battle.jpg',                      1600, 900, {'quality': 78}),
+    'nawyah/screen-controls.webp':     ('Nowiah/Screens/controls.jpg',                           1600, 900, {'quality': 78}),
+    'nawyah/screen-saves.webp':        ('Nowiah/Screens/load-game.jpg',                          1600, 900, {'quality': 78}),
 
     # ---- Insectmen Jungle ----
     'insectmen-jungle/title.webp':     ('Insectmen Jungle/loading StartScreen.png',              1400, 800),
@@ -103,6 +139,7 @@ IMAGES = {
 # Social-share cards (1200x630). art = (source, mode) where mode is 'contain' (art on the right)
 # or 'cover' (picture fills the right side and fades into the dark panel).
 OG = {
+    'og/nawyah.jpg':           ('Nowiah',           'Story-driven tank battles', '#e0b34a', 'Nowiah/Poster.png', 'cover'),
     'og/my-lost-parts.jpg':    ('My Lost Parts',    'Physics puzzle game', '#7cc4ff', 'my Lost Parts/Goro.png', 'contain'),
     'og/insectmen-jungle.jpg': ('Insectmen Jungle', 'Action game',         '#9bd35a', 'Insectmen Jungle/loading StartScreen.png', 'cover'),
 }
