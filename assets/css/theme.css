@@ -283,6 +283,65 @@ html[dir="rtl"] .lightbox .prev, html[dir="rtl"] .lightbox .next { transform: sc
 .more-projects strong { display: block; font-size: .98rem; }
 .more-projects span { font-size: .8rem; color: var(--faint); }
 
+/* A wide (landscape) image in a project hero, e.g. key art */
+.page-hero .visual img.wide { width: 100%; height: auto; max-height: none; }
+
+/* Video players ------------------------------------------------------------ */
+.video-main { margin: 0; }
+.video-main video, .video-card video { display: block; width: 100%; height: 100%; background: #05090c; border-radius: var(--radius); border: 1px solid var(--line-strong); box-shadow: var(--shadow); }
+.video-main video { aspect-ratio: 16 / 9; }
+.video-row { display: grid; grid-template-columns: 3.16fr 1fr; gap: 16px; margin-top: 16px; align-items: start; }
+.video-card { margin: 0; }
+.video-card video { aspect-ratio: 16 / 9; object-fit: contain; }
+.video-card.vertical video { aspect-ratio: 9 / 16; }
+.video-main figcaption, .video-card figcaption { padding: 10px 4px 0; color: var(--muted); font-size: .9rem; }
+.video-main figcaption strong, .video-card figcaption strong { color: var(--ink); display: block; font-size: 1.02rem; }
+
+/* Tank cards with stat bars ------------------------------------------------ */
+.tank-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.tank-card { --tank: var(--accent); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--tank); border-radius: var(--radius); padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; }
+.tank-card img { width: 100%; height: 230px; object-fit: contain; filter: drop-shadow(0 14px 24px rgba(0, 0, 0, .45)); }
+.tank-card h3 { font-size: 1.7rem; letter-spacing: -.03em; display: flex; align-items: baseline; gap: 10px; }
+.tank-card h3 .arabic { color: var(--tank); font-size: 1.2rem; font-weight: 600; }
+.tank-card .role { color: var(--tank); font-weight: 800; font-size: .78rem; text-transform: uppercase; letter-spacing: .14em; }
+html[lang="ar"] .tank-card .role { letter-spacing: 0; font-size: .9rem; }
+.tank-card p { color: var(--muted); margin: 0; font-size: .94rem; }
+.tank-card .ability { display: inline-flex; align-self: flex-start; gap: 6px; padding: 5px 11px; border-radius: 99px; background: color-mix(in srgb, var(--tank) 16%, transparent); border: 1px solid color-mix(in srgb, var(--tank) 45%, transparent); font-size: .82rem; font-weight: 700; }
+.stats { display: grid; gap: 7px; margin: 4px 0 0; }
+.stats div { display: grid; grid-template-columns: 82px 1fr; align-items: center; gap: 10px; font-size: .76rem; color: var(--faint); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+html[lang="ar"] .stats div { letter-spacing: 0; font-size: .85rem; }
+.stats i { display: block; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.stats i::before { content: ""; display: block; height: 100%; width: var(--v); background: var(--tank); border-radius: inherit; }
+.tank-card .drivers { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+.tank-card .drivers b { color: var(--ink); }
+.tank-barq { --tank: #e5533c; }
+.tank-qaher { --tank: #4d7ff0; }
+.tank-jabar { --tank: #6fb44f; }
+
+/* Character cards: tank chip and quote */
+.cast .who { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.cast .who .arabic { color: var(--accent); font-size: 1rem; font-weight: 600; }
+.cast .chip { display: block; margin: 6px 0 4px; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; color: var(--tank, var(--accent)); }
+html[lang="ar"] .cast .chip { letter-spacing: 0; font-size: .82rem; }
+.cast blockquote { margin: 10px 0 0; padding: 8px 12px; border-inline-start: 3px solid var(--tank, var(--accent)); background: rgba(255, 255, 255, .04); border-radius: 0 8px 8px 0; font-style: italic; color: var(--ink); font-size: .92rem; }
+html[dir="rtl"] .cast blockquote { border-radius: 8px 0 0 8px; }
+.cast.two { grid-template-columns: repeat(2, 1fr); }
+.cast.two img { height: 420px; }
+.pull-quote { margin: 26px 0 0; padding: 0; font-size: clamp(1.2rem, 2.2vw, 1.6rem); font-style: italic; color: var(--ink); max-width: 760px; }
+.pull-quote cite { display: block; margin-top: 8px; font-style: normal; font-size: .9rem; color: var(--accent); font-weight: 700; }
+
+@media (max-width: 960px) {
+  .tank-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .video-row { grid-template-columns: 1fr; }
+  .video-card.vertical { max-width: 340px; justify-self: center; width: 100%; }
+}
+@media (max-width: 600px) {
+  .tank-cards, .cast.two { grid-template-columns: 1fr; }
+  .cast.two img { height: 320px; }
+}
+
 /* Footer ------------------------------------------------------------------- */
 .footer { margin-top: 40px; padding: 44px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }

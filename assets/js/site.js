@@ -9,7 +9,7 @@
    ========================================================================== */
 
 const PROJECTS = [
-  { slug: 'nawyah',        en: 'Nawyah',         ar: 'النوية',         typeEn: 'Tank battle game', typeAr: 'لعبة معارك دبابات', thumb: '/assets/img/nawyah/tank-red.webp' },
+  { slug: 'nawyah',        en: 'Nowiah',         ar: 'نويّة',          typeEn: 'Tank battle game', typeAr: 'لعبة معارك دبابات', thumb: '/assets/img/nawyah/barq.webp' },
   { slug: 'biogear',       en: 'Maher BioGear',  ar: 'ماهر بايوجير',  typeEn: 'Mobile shooter',   typeAr: 'لعبة جوال',          thumb: '/assets/img/biogear/icon.webp' },
   { slug: 'galaxy-prince', en: 'Galaxy Prince',  ar: 'أمير المجرة',   typeEn: 'Manga',            typeAr: 'مانجا',              thumb: '/assets/img/galaxy-prince/cover.webp' },
   { slug: 'my-lost-parts', en: 'My Lost Parts',  ar: 'أجزائي المفقودة', typeEn: 'Puzzle game',      typeAr: 'لعبة ألغاز',       thumb: '/assets/img/my-lost-parts/goro.webp' },
